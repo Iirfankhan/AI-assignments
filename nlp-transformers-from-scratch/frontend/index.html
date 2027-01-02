@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Called It — European Football</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <span class="logo">CALLED IT</span>
+    <span class="tagline">European Football · Visca el Barca.</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Who takes the match?</h1>
+      <p>Call European football results—starting with FC Barcelona—then come back and score your accuracy.</p>
+
+      <form id="form">
+        <label>Club / Team
+          <input id="team" required maxlength="100" placeholder="e.g. Barcelona">
+        </label>
+        <label class="wide">Your prediction
+          <input id="prediction" required maxlength="300" placeholder="Barcelona will win by 2+ goals">
+        </label>
+        <label><span>Confidence: <output id="confidence_value">75</output>%</span>
+          <input id="confidence" type="range" min="50" max="100" value="75">
+        </label>
+        <label>Check date
+          <input id="check_date" type="date" required>
+        </label>
+        <button id="save" class="primary">&#9654; Call it</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+
+    <section>
+      <h2>Your Score</h2>
+      <div id="stats" class="stats"></div>
+    </section>
+
+    <section>
+      <h2>My Predictions</h2>
+      <div id="list" class="grid"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
